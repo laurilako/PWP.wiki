@@ -8,9 +8,6 @@
 |Author 4 name| Bishwas Wagle        |                               
 |Evaluation mode |      |
 
-
-<p><a target="_blank" href="https://app.eraser.io/workspace/6O8udTKhOMJaYwfHdvvE" id="edit-in-eraser-github-link"><img alt="Edit in Eraser" src="https://firebasestorage.googleapis.com/v0/b/second-petal-295822.appspot.com/o/images%2Fgithub%2FOpen%20in%20Eraser.svg?alt=media&amp;token=968381c8-a7e7-472a-8ed6-4a6626da5501"></a></p>
-
 # PWP SPRING 2024
 # PROJECT NAME: SelliX
 # Overview
@@ -63,17 +60,17 @@ Finnish online marketplaces are mainly for a Finnish audience and are likely to 
 - Geolocation (consideration)
     - Display product location on Google map
 ### User Flows & Mocks
-![user-flow.png](/uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___8ysZfsJr8K705tvHcarJC.png "user-flow.png")
+![user-flow.png](./uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___8ysZfsJr8K705tvHcarJC.png "user-flow.png")
 
 ### A basic sketch of the screen
-![wireframing.png](/uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___ucW3sMWJ7Fx5lzXhpgiez.png "wireframing.png")
+![wireframing.png](./uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___ucW3sMWJ7Fx5lzXhpgiez.png "wireframing.png")
 
 ### Technical Architecture
 #### Data model
-![data-model.png](/uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___k6WrDo5s5U9VTS2NRanNk.png "data-model.png")
+![data-model.png](./uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___k6WrDo5s5U9VTS2NRanNk.png "data-model.png")
 
 #### System architecture
-![system-architecture.png](/uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___Ui1NfoFHYfF0Mpv4LwKto.png "system-architecture.png")
+![system-architecture.png](./uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___Ui1NfoFHYfF0Mpv4LwKto.png "system-architecture.png")
 
 ### Client
 - Next.js 14 
