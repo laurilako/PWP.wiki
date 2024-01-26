@@ -1,4 +1,3 @@
-# RESTful API description
 # SelliX
 ## Overview
 
@@ -65,18 +64,6 @@ Data model diagram which describes more about possible data models.
 ---
 
 ## API uses
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-Describe at least one client and one service that could use your Web API. You must explain here what is the functionality provided by the client/service, and how it uses the Web API to implement this functionality. 
-</bloquote>
-
-</details>
-
----
 
 #### System architecture
 
