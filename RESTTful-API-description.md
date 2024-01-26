@@ -180,19 +180,15 @@ The purpose of this task is to get more familiar with what an API is. This will 
 </details>
 
 ---
-
-
-
-:pencil2: *Write your text here*
 In exploring existing APIs closely related to the functionality we visioned for Sellix, we came across the eBay API. The eBay API facilitates access to eBay's vast marketplace, enabling developers to integrate features such as user authentication, listing management, and search functionalities into their applications.
 
-## Functionality Provided by the eBay API:
+### Functionality Provided by the eBay API:
 
-**User Authentication**: Allows users to authenticate and access their eBay accounts securely.
-**Listing Management**: Permits users to create, edit, and manage listings for products or services they wish to sell on eBay's platform.
-**Search Functionalities**: Offers robust search capabilities, enabling users to search for specific items based on keywords, categories, and other parameters.
-**Product Reviews**: Provides access to product reviews and ratings, allowing buyers to make informed purchasing decisions.
-**Messaging System**: Facilitates communication between buyers and sellers through an integrated messaging system.
+* **User Authentication**: Allows users to authenticate and access their eBay accounts securely.
+* **Listing Management**: Permits users to create, edit, and manage listings for products or services they wish to sell on eBay's platform.
+* **Search Functionalities**: Offers robust search capabilities, enabling users to search for specific items based on keywords, categories, and other parameters.
+* **Product Reviews**: Provides access to product reviews and ratings, allowing buyers to make informed purchasing decisions.
+* **Messaging System**: Facilitates communication between buyers and sellers through an integrated messaging system.
 
 ### Classification of the eBay API:
 The eBay API falls under the category of CRUD REST (Create, Read, Update, Delete Representational State Transfer) APIs. It allows users to perform CRUD operations on various resources within the eBay marketplace, including listings, user accounts, and product reviews.
