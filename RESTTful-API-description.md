@@ -130,17 +130,17 @@ In our application:
     - Display product location on Google map
 ### User Flows & Mocks
 
-![user-flow.png](./uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___8ysZfsJr8K705tvHcarJC.png "user-flow.png")
+![user-flow.png](./uploads/userflow.png "user-flow.png")
 
 ### A basic sketch of the screen
-![wireframing.png](./uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___ucW3sMWJ7Fx5lzXhpgiez.png "wireframing.png")
+![wireframing.png](./uploads/wireframe.png "wireframing.png")
 
 ### Technical Architecture
 
 Data model diagram which describes more about possible data models.
 
 #### Data model
-![data-model.png](./uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___k6WrDo5s5U9VTS2NRanNk.png "data-model.png")
+![data-model.png](./uploads/datamodel.png "data-model.png")
 
 ---
 
@@ -162,7 +162,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 Our system architecture describes clients and services that will use our API. For example, there are CRUD options available for product in our front-end client which relies on our API.
 
-![system-architecture.png](./uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___Ui1NfoFHYfF0Mpv4LwKto.png "system-architecture.png")
+![system-architecture.png](./uploads/architecture.png "system-architecture.png")
 
 
 ## Related work
