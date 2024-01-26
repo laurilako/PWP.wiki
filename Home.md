@@ -14,6 +14,9 @@
 # PWP SPRING 2024
 # PROJECT NAME: SelliX
 # Overview
+
+MAIN REPOSITORY USED FOR DEVELOPMENT IS SEPARATE AND PRIVATE UNTIL END OF DEVELOPMENT. THIS REPOSITORY IS ONLY FOR WIKI.
+
 - [﻿Product Requirement](https://app.eraser.io/workspace/6O8udTKhOMJaYwfHdvvE#rPKwC4Y4bp0MpUrUaNt6d)  
     - [﻿Problem](https://app.eraser.io/workspace/6O8udTKhOMJaYwfHdvvE#mXXSb2E1znYL5mAiR4uiA)  
     - [﻿Goals & Success](https://app.eraser.io/workspace/6O8udTKhOMJaYwfHdvvE#jLTDSqLUh5q49w6-jIIv8)  
