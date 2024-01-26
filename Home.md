@@ -60,17 +60,17 @@ Finnish online marketplaces are mainly for a Finnish audience and are likely to 
 - Geolocation (consideration)
     - Display product location on Google map
 ### User Flows & Mocks
-![user-flow.png](/.eraser/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___8ysZfsJr8K705tvHcarJC.png "user-flow.png")
+![user-flow.png](/upload/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___8ysZfsJr8K705tvHcarJC.png "user-flow.png")
 
 ### A basic sketch of the screen
-![wireframing.png](/.eraser/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___ucW3sMWJ7Fx5lzXhpgiez.png "wireframing.png")
+![wireframing.png](/upload/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___ucW3sMWJ7Fx5lzXhpgiez.png "wireframing.png")
 
 ### Technical Architecture
 #### Data model
-![data-model.png](/.eraser/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___k6WrDo5s5U9VTS2NRanNk.png "data-model.png")
+![data-model.png](/upload/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___k6WrDo5s5U9VTS2NRanNk.png "data-model.png")
 
 #### System architecture
-![system-architecture.png](/.eraser/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___Ui1NfoFHYfF0Mpv4LwKto.png "system-architecture.png")
+![system-architecture.png](/upload/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___Ui1NfoFHYfF0Mpv4LwKto.png "system-architecture.png")
 
 ### Client
 - Next.js 14 
