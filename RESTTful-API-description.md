@@ -131,7 +131,6 @@ In our application:
 ### User Flows & Mocks
 
 ![user-flow.png](./uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___8ysZfsJr8K705tvHcarJC.png "user-flow.png")
-![image](https://github.com/laurilako/PWP/assets/11161347/26f49964-9a46-418d-8793-25cbad08f893)
 
 
 ### A basic sketch of the screen
