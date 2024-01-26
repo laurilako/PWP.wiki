@@ -191,8 +191,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Writing documentation, planning, research on topic|Konsta Laurila|6| 
+|Writing documentation, planning, research on topic|Bishwas Wagle|6| 
+|Writing documentation, planning, research on topic|Kurosh Husseini|6| 
+|Writing documentation, planning, research on topic|Aleksi Illikainen|6|
