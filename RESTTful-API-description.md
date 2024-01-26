@@ -166,19 +166,6 @@ Our system architecture describes clients and services that will use our API. Fo
 
 
 ## Related work
-<details>
-<summary>
-:bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
-</summary>
-
-<bloquote>
-Find at least one API that resembles the functionality provided by yours. Explain in detail the functionality provided by the API. Classify the API according to its type (RPC, CRUD REST, pure REST, hypermedia driven ...) justifying your selection. Provide at least one example client that uses this API.
-
-The purpose of this task is to get more familiar with what an API is. This will be helpful in describing your own API. Therefore, it is recommended to do this section after you have decided the topic of your project but before writing your API description.
-</bloquote>
-
-</details>
-
 ---
 In exploring existing APIs closely related to the functionality we visioned for Sellix, we came across the eBay API. The eBay API facilitates access to eBay's vast marketplace, enabling developers to integrate features such as user authentication, listing management, and search functionalities into their applications.
 
