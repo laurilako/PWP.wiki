@@ -104,6 +104,13 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
+In our application:
+
+- Users can create an account or log in.
+- Users can create and edit listings for items in the marketplace through the front end which utilizes the API.
+- Users can search for items listed by other users. 
+- User satisfaction could be tracked with product/seller reviews and ratings.
+
 ### Features
 - User Registration
     - Users can create an account providing basic details
@@ -129,6 +136,9 @@ This section is important because it outlines the concepts that you will later i
 ![wireframing.png](./uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___ucW3sMWJ7Fx5lzXhpgiez.png "wireframing.png")
 
 ### Technical Architecture
+
+Data model diagram which describes more about possible data models.
+
 #### Data model
 ![data-model.png](./uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___k6WrDo5s5U9VTS2NRanNk.png "data-model.png")
 
