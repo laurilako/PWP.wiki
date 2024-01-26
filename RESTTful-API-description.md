@@ -166,7 +166,6 @@ Our system architecture describes clients and services that will use our API. Fo
 
 
 ## Related work
----
 In exploring existing APIs closely related to the functionality we visioned for Sellix, we came across the eBay API. The eBay API facilitates access to eBay's vast marketplace, enabling developers to integrate features such as user authentication, listing management, and search functionalities into their applications.
 
 ### Functionality Provided by the eBay API:
