@@ -1,11 +1,11 @@
 |**Programmable Web Project** <br/>   *Spring 2024*||
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
-|**Project title** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
+|**Project Name** | SelliX   |                       
+|Author 1 name| Konsta Laurila        |                 
+|Author 2 name| Aleksi Illikainen       |                
+|Author 3 name| Kurosh Husseini        |                   
+|Author 4 name| Bishwas Wagle        |                               
 |Evaluation mode |      |
 
 
