@@ -196,6 +196,10 @@ The eBay API falls under the category of CRUD REST (Create, Read, Update, Delete
 ### Example Client Using the eBay API:
 An example client that utilizes the eBay API is the GarageSale application for macOS and iOS. GarageSale allows users to create and manage eBay listings directly from their desktop or mobile devices, leveraging the functionality provided by the eBay API for seamless integration with eBay's marketplace.
 
+### References:
+* eBay Developer Program (https://developer.ebay.com)
+* eBay API Reference.(https://developer.ebay.com/api-docs)
+
 ---
 
 
