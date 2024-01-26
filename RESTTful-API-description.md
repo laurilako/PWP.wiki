@@ -131,6 +131,7 @@ In our application:
 ### User Flows & Mocks
 
 ![user-flow.png](./uploads/6O8udTKhOMJaYwfHdvvE___34m8FpSJhJhqwuV9MP4c3sfQZq42___8ysZfsJr8K705tvHcarJC.png "user-flow.png")
+test
 ![](https://unioulu-my.sharepoint.com/:i:/g/personal/bwagle23_student_oulu_fi/EYUO36dFaAdCuDIoLvNd46cBYl2MFD61Fge3sZUygkv03w?e=ZbQn3i)
 
 ### A basic sketch of the screen
