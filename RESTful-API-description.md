@@ -107,7 +107,20 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+#### View Products  
+When users access the site, they can effortlessly explore featured products showcased on the front page. Upon entering, a client initiates a request to the products route on the lower level. This request retrieves product information from the database and responds to the client accordingly, which then gets presented to the user.
+
+#### Filter Products
+Users have the ability to refine their product search. By entering a specific item key/word or name, the client sends a request to the products/search route. This route systematically examines the products and their attributes, returning only those (as a list) that match the specified criteria.
+
+#### Create Product
+Product creation is achieved by completing a form on the client. Upon submission, the client sends a post request to the API's products route, which then gets added to the database.
+
+#### Get Single Product
+Clients can obtain detailed information about a specific product by sending the API its unique product ID. The API efficiently searches the database and promptly responds to the client with the relevant product details.
+
+#### Update Product
+Users can modify their created products by submitting a put request to the API. The API, in turn, captures the updated values from the client's request, promptly applying the changes to the products, and responding with a 201 status code to signify successful updating.
 
 
 
