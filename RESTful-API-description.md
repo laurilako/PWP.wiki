@@ -89,7 +89,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-The API permits users to view, create, edit, delete listing for certain product that they want to either buy or sell. API permits users to buy / sell listing and after that they can review the seller / buyer. Seller / buyer is just another user on the platform. Each user has own profile with basic details and product, personal review history that everyone can see. API permits users to view all available listings and possibly view them by tags that can be attached to listing in its creation phase. Each listing is unique and is either available, or sold/bought (not available anymore). With API, user can view all own listing or listings that user has bought or sold.
+The API permits users to view, create, edit, delete listing for certain product that they want to either buy or sell. API permits users to buy / sell product and after that they can review the seller / buyer. Seller / buyer is just another user on the platform. Each user has own profile with basic details and product, personal review history that everyone can see. API permits users to view all available products and possibly view them by tags that can be attached to product in its creation phase. Each product is unique and is either available, or sold/bought (not available anymore). With API, user can view all own products or products that user has bought or sold.
 
 Initial diagrams, data model sketch that shows possible relations:
 
