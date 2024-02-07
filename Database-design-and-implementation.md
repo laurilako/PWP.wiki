@@ -93,9 +93,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | email              | string   | Email address of the user, must be unique.             |
 | password           | string   | Encrypted password of the user.                         |
 | reviewStat         | float    | Review statistics of the user.                          |
-| products           | products | Listings posted by the user for sell or rent.          |
-| purchasedProducts  | array    | Products purchased by the user.                        |
-| favourites         | array    | Products marked as favourite by the user.               |
+| products           | array | Product IDs posted by the user for sell.          |
+| purchasedProducts  | array    | Products IDs purchased by the user.                        |
+| favourites         | array    | Products IDs marked as favourite by the user.               |
 
 ### Relationships
 
@@ -103,7 +103,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 - **User.purchasedProducts** `<` **PurchasedProduct**
 - **User.favourites** `<` **Products.id**
 
-## Products
+## Product
 
 | **Attribute** | **Type**     | **Description**                                         |
 |---------------|--------------|---------------------------------------------------------|
@@ -144,10 +144,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: _Do not forget to include a diagram presenting the relations_
 
-<img src="./uploads/image.png" width="1000" height="auto" alt="Image of diagram presenting the relations"/>
-![alt text](image.png)
-## Database implementation
+<img src="./uploads/database_model.png" width="1000" height="auto" alt="Image of diagram presenting the relations"/>
 
+## Database implementation
+![alt text](image.png)
 <details>
 <summary>
 :computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
