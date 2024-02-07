@@ -82,83 +82,70 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ## User
 
-|      **Name**      | **Type** |        **Restrictions**        |                          **Description**                           | **Characteristics** |                              **Links**                              |
-| :----------------: | :------: | :----------------------------: | :----------------------------------------------------------------: | :-----------------: | :-----------------------------------------------------------------: |
-|      User ID       |  String  |         Must be unique         |                     Unique identifier for user                     |     Primary Key     | Referenced by Product For Sell, Product For Rent, Purchased Product |
-|       Image        |  Image   |               -                |                         Image of the user                          |          -          |                                  -                                  |
-|     First Name     |  String  |               -                |                       First name of the user                       |          -          |                                  -                                  |
-|     Last Name      |  String  |               -                |                       Last name of the user                        |          -          |                                  -                                  |
-|    Phone Number    |  String  |         Must be unique         |                     Contact number of the user                     |       Unique        |                                  -                                  |
-|      Address       |  String  |               -                |                        Address of the user                         |          -          |                                  -                                  |
-|       Email        |  String  |         Must be unique         |                     Email address of the user                      |       Unique        |                                  -                                  |
-|      Password      |  String  |               -                |                   Encrypted password of the user                   |          -          |                                  -                                  |
-|    Review Stat     |  Float   |               -                |                   Review statistics of the user                    |          -          |                                  -                                  |
-|      Listings      |  Array   |     Contains Users Created Products     |                    Listings posted by the user for sell or rent                    |          -          |                        Referenced by Listing                        |
-| Products For Rent  |  Array   | Contains Product For Rent IDs  |                   Products for rent by the user                    |          -          |                   Referenced by Product For Rent                    |
-| Products For Sell  |  Array   | Contains Product For Sell IDs  |                   Products for sale by the user                    |          -          |                   Referenced by Product For Sell                    |
-| Purchased Products |  Array   | Contains Purchased Product IDs |                   Products purchased by the user                   |          -          |                   Referenced by Purchased Product                   |
-|     Favourites     |  Array   |     Contains products IDs      | Products marked as favourite by the user could be rent or for sell |          -          |                        Referenced by Listing                        |
+| **Attribute**      | **Type** | **Description**                                         |
+|--------------------|----------|---------------------------------------------------------|
+| id                 | string   | Unique identifier for the user.                         |
+| image              | image    | Image of the user.                                      |
+| firstName          | string   | First name of the user.                                |
+| lastName           | string   | Last name of the user.                                 |
+| phoneNumber        | string   | Contact number of the user, must be unique.            |
+| address            | string   | Address of the user.                                   |
+| email              | string   | Email address of the user, must be unique.             |
+| password           | string   | Encrypted password of the user.                         |
+| reviewStat         | float    | Review statistics of the user.                          |
+| products           | products | Listings posted by the user for sell or rent.          |
+| purchasedProducts  | array    | Products purchased by the user.                        |
+| favourites         | array    | Products marked as favourite by the user.               |
 
-## Users created products
+### Relationships
 
-|     **Name**      | **Type** |     **Restrictions**      |         **Description**          | **Characteristics** |           **Links**            |
-| :---------------: | :------: | :-----------------------: | :------------------------------: | :-----------------: | :----------------------------: |
-| Products For Sell |  Array   | Contains Product For Sell | Products for sale in the listing |          -          | Referenced by Product For Sell |
-| Product For Rent  |  Array   | Contains Product For Rent | Product for rent in the listing  |          -          | Referenced by Product For Rent |
+- **User.products** `<` **Products**
+- **User.purchasedProducts** `<` **PurchasedProduct**
+- **User.favourites** `<` **Products.id**
 
-## Product for sell
+## Products
 
-|  **Name**   | **Type**  | **Restrictions** |               **Description**                | **Characteristics** |     **Links**      |
-| :---------: | :-------: | :--------------: | :------------------------------------------: | :-----------------: | :----------------: |
-|     Id      |  String   |  Must be unique  |      Unique identifier for the product       |     Primary Key     |         -          |
-|    Name     |  String   |        -         |             Name of the product              |          -          |         -          |
-|   Images    |   Array   | Contains strings |            Images of the product             |          -          |         -          |
-| Description |  String   |        -         |          Description of the product          |          -          |         -          |
-|  Location   | Location  |        -         |           Location of the product            |          -          |         -          |
-|    Price    |  Number   |        -         |             Price of the product             |          -          |         -          |
-|    Tags     |   Array   |  Contains Type   |       Tags associated with the product       |          -          |         -          |
-|    Owner    |   User    |        -         |          User who owns the product           |          -          | Referenced by User |
-|    Buyer    |   User    |        -         |         User who bought the product          |          -          | Referenced by User |
-|    Sold     |  Boolean  |        -         |      Whether the product has been sold       |          -          |         -          |
-| Created At  | Timestamp |        -         |    Timestamp when the product was created    |          -          |         -          |
-| Modified At | Timestamp |        -         | Timestamp when the product was last modified |          -          |         -          |
+| **Attribute** | **Type**     | **Description**                                         |
+|---------------|--------------|---------------------------------------------------------|
+| id            | string       | Unique identifier for the product.                     |
+| name          | string       | Name of the product.                                    |
+| images        | array        | Images of the product.                                  |
+| description   | string       | Description of the product.                             |
+| location      | location     | Location of the product.                                |
+| price         | number       | Price of the product.                                   |
+| tags          | array        | Tags associated with the product.                       |
+| owner         | User         | User who owns the product.                              |
+| buyer         | User         | User who bought/buys the product.                            |
+| sold          | boolean      | Whether the product has been sold.                      |
+| createdAt     | timestamp    | Timestamp when the product was created.                 |
+| modifiedAt    | timestamp    | Timestamp when the product was last modified.           |
 
-## Product for rent
+### Relationships
 
-|    **Name**     | **Type**  | **Restrictions** |               **Description**                | **Characteristics** |     **Links**      |
-| :-------------: | :-------: | :--------------: | :------------------------------------------: | :-----------------: | :----------------: |
-|       Id        |  String   |  Must be unique  |      Unique identifier for the product       |     Primary Key     |         -          |
-|      Name       |  String   |        -         |             Name of the product              |          -          |         -          |
-|     Images      |   Array   | Contains strings |            Images of the product             |          -          |         -          |
-|   Description   |  String   |        -         |          Description of the product          |          -          |         -          |
-|    Location     | Location  |        -         |           Location of the product            |          -          |         -          |
-|      Price      |  Number   |        -         |             Price of the product             |          -          |         -          |
-|      Tags       |   Array   |  Contains Type   |       Tags associated with the product       |          -          |         -          |
-|      Owner      |   User    |        -         |          User who owns the product           |          -          | Referenced by User |
-|     Renter      |   User    |        -         |          User who rents the product          |          -          | Referenced by User |
-|     Rented      |  Boolean  |        -         |     Whether the product has been rented      |          -          |         -          |
-|   Created At    | Timestamp |        -         |    Timestamp when the product was created    |          -          |         -          |
-|   Modified At   | Timestamp |        -         | Timestamp when the product was last modified |          -          |         -          |
-|   Start Date    | Timestamp |        -         |            Start date of the rent            |          -          |         -          |
-| Expiration Date | Timestamp |        -         |         Expiration date of the rent          |          -          |         -          |
+- **Products.owner** `<` **User**
+- **Products.buyer** `<` **User**
 
-## Purchased product
+## PurchasedProduct
 
-|  **Name**   | **Type** | **Restrictions** |               **Description**               | **Characteristics** |     **Links**      |
-| :---------: | :------: | :--------------: | :-----------------------------------------: | :-----------------: | :----------------: |
-|     Id      |  String  |  Must be unique  | Unique identifier for the purchased product |     Primary Key     |         -          |
-|    Name     |  String  |        -         |        Name of the purchased product        |          -          |         -          |
-|   Images    |  Array   | Contains strings |       Images of the purchased product       |          -          |         -          |
-| Description |  String  |        -         |    Description of the purchased product     |          -          |         -          |
-|  Location   | Location |        -         |      Location of the purchased product      |          -          |         -          |
-|    Price    |  Number  |        -         |       Price of the purchased product        |          -          |         -          |
-|   Seller    |   User   |        -         |          User who sold the product          |          -          | Referenced by User |
+| **Attribute** | **Type**     | **Description**                                         |
+|---------------|--------------|---------------------------------------------------------|
+| id            | string       | Unique identifier for the purchased product.           |
+| name          | string       | Name of the purchased product.                          |
+| images        | array        | Images of the purchased product.                        |
+| description   | string       | Description of the purchased product.                   |
+| location      | location     | Location of the purchased product.                      |
+| price         | number       | Price of the purchased product.                         |
+| seller        | User         | User who sold the product.                              |
+
+### Relationships
+
+- **PurchasedProduct.seller** `<` **User**
 
 
 :pencil2: _Do not forget to include a diagram presenting the relations_
 
 <img src="./uploads/image.png" width="1000" height="auto" alt="Image of diagram presenting the relations"/>
-
+![alt text](image.png)
 ## Database implementation
 
 <details>
