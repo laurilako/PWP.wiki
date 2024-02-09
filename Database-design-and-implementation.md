@@ -185,7 +185,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |                      **Task**                      |    **Student**    | **Estimated time** |
 | :------------------------------------------------: | :---------------: | :----------------: |
-| Writing documentation, planning, research on topic |  Konsta Laurila   |         8          |
+| Database design, implementation |  Konsta Laurila   |         8          |
 | Writing documentation, planning, research on topic |   Bishwas Wagle   |         0          |
 | Writing documentation, planning, research on topic |  Kurosh Husseini  |         6          |
 | Writing documentation, planning, research on topic | Aleksi Illikainen |         0          |
