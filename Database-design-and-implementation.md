@@ -80,74 +80,104 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: _The table can have the following structure_
 
+## Auth Session
+
+| **Attribute** | **Type**         | **Description**                                    | **Restrictions** |
+| ------------- | ---------------- | -------------------------------------------------- | ---------------- |
+| id            | string (max 255) | Unique identifier for the auth session.            | PRIMARY KEY      |
+| user          | User             | User associated with the auth session.             |                  |
+| api_key       | string (max 255) | API key for the auth session.                      |                  |
+| createdAt     | timestamp        | Timestamp when the auth session was created.       |                  |
+| modifiedAt    | timestamp        | Timestamp when the auth session was last modified. |                  |
+
+### Relationships
+
+- **Auth Session.user** `<` **User**
+
+## Explanation of the table
+
+Attributes:
+
+- id: A unique identifier for the authentication session, which is a string with a maximum length of 255 characters. It is the primary key for the Auth Session table.
+- user: A reference to the User associated with the authentication session.
+- api_key: A string that represents the API key for the authentication session, with a maximum length of 255 characters.
+- createdAt: A timestamp indicating when the authentication session was created.
+- modifiedAt: A timestamp indicating when the authentication session was last modified.
+
 ## User
 
-| **Attribute**      | **Type** | **Description**                                         |
-|--------------------|----------|---------------------------------------------------------|
-| id                 | string   | Unique identifier for the user.                         |
-| image              | image    | Image of the user.                                      |
-| firstName          | string   | First name of the user.                                |
-| lastName           | string   | Last name of the user.                                 |
-| phoneNumber        | string   | Contact number of the user, must be unique.            |
-| address            | string   | Address of the user.                                   |
-| email              | string   | Email address of the user, must be unique.             |
-| password           | string   | Encrypted password of the user.                         |
-| reviewStat         | float    | Review statistics of the user.                          |
-| products           | array | Product IDs posted by the user for sell.          |
-| purchasedProducts  | array    | Products IDs purchased by the user.                        |
-| favourites         | array    | Products IDs marked as favourite by the user.               |
+| **Attribute** | **Type**                   | **Description**                                                                   | **Restrictions** |
+| ------------- | -------------------------- | --------------------------------------------------------------------------------- | ---------------- |
+| id            | string (max 255)           | Unique identifier for the user.                                                   | PRIMARY KEY      |
+| username      | string (max 255)           | username of the user.                                                             | UNIQUE           |
+| phoneNumber   | string (max 255)           | Contact number of the user, must be unique.                                       | UNIQUE           |
+| address       | string (max 255)           | Address of the user.                                                              |                  |
+| email         | string (max 255)           | Email address of the user, must be unique.                                        | UNIQUE           |
+| password      | string (max 255)           | Encrypted password of the user. Must include on upper letter character and number |                  |
+| reviewStat    | float                      | Review statistics of the user.                                                    |                  |
+| products      | array of products          | Product posted by the user for sell.                                              |                  |
+| favourites    | array of strings (max 255) | product ids marked as favorite by the user.                                       |                  |
 
 ### Relationships
 
 - **User.products** `<` **Products**
-- **User.purchasedProducts** `<` **PurchasedProduct**
 - **User.favourites** `<` **Products.id**
+
+## Explanation of the table
+
+**Note: This is saparate table**
+Attributes:
+
+- id: A unique identifier for the user, which is a string with a maximum length of 255 characters. It is the primary key for the User table.
+- username: The username of the user, which is a string with a maximum length of 255 characters.
+- phoneNumber: The contact number of the user, which is a string with a maximum length of 255 characters and must be unique.
+- address: The address of the user, which is a string with a maximum length of 255 characters.
+- email: The email address of the user, which is a string with a maximum length of 255 characters and must be unique.
+- password: The encrypted password of the user, which is a string with a maximum length of 255 characters.
+- reviewStat: The review statistics of the user, which is a floating-point number.
+- products: An array of products that represent products posted by the user for sale. Technically when user posts a product its information is added to the table which
+- favorites: An array of strings that contains ids of products added to the favorites
 
 ## Product
 
-| **Attribute** | **Type**     | **Description**                                         |
-|---------------|--------------|---------------------------------------------------------|
-| id            | string       | Unique identifier for the product.                     |
-| name          | string       | Name of the product.                                    |
-| images        | array        | Images of the product.                                  |
-| description   | string       | Description of the product.                             |
-| location      | location     | Location of the product.                                |
-| price         | number       | Price of the product.                                   |
-| tags          | array        | Tags associated with the product.                       |
-| owner         | User         | User who owns the product.                              |
-| buyer         | User         | User who bought/buys the product.                            |
-| sold          | boolean      | Whether the product has been sold.                      |
-| createdAt     | timestamp    | Timestamp when the product was created.                 |
-| modifiedAt    | timestamp    | Timestamp when the product was last modified.           |
+| **Attribute** | **Type**         | **Description**                               | **Restrictions** |
+| ------------- | ---------------- | --------------------------------------------- | ---------------- |
+| id            | string (max 255) | Unique identifier for the product.            | PRIMARY KEY      |
+| name          | string (max 255) | Name of the product.                          | UNIQUE           |
+| images        | array of strings | Images of the product.                        |                  |
+| description   | string (max 255) | Description of the product.                   |                  |
+| location      | location         | Location of the product.                      |                  |
+| price         | number           | Price of the product.                         |                  |
+| tags          | array of strings | Tags associated with the product.             |                  |
+| owner         | User             | User who owns the product.                    |                  |
+| Buyer         | User             | User who bought the product.                  |                  |
+| createdAt     | timestamp        | Timestamp when the product was created.       |                  |
+| modifiedAt    | timestamp        | Timestamp when the product was last modified. |                  |
 
 ### Relationships
 
 - **Products.owner** `<` **User**
-- **Products.buyer** `<` **User**
 
-## PurchasedProduct
+## Explanation of the table
 
-| **Attribute** | **Type**     | **Description**                                         |
-|---------------|--------------|---------------------------------------------------------|
-| id            | string       | Unique identifier for the purchased product.           |
-| name          | string       | Name of the purchased product.                          |
-| images        | array        | Images of the purchased product.                        |
-| description   | string       | Description of the purchased product.                   |
-| location      | location     | Location of the purchased product.                      |
-| price         | number       | Price of the purchased product.                         |
-| seller        | User         | User who sold the product.                              |
-
-### Relationships
-
-- **PurchasedProduct.seller** `<` **User**
-
+- id: A unique identifier for the product, which is a string with a maximum length of 255 characters. It is the primary key for the Product table.
+- name: The name of the product, which is a string with a maximum length of 255 characters.
+- images: An array of strings that represent images of the product
+- description: The description of the product, which is a string with a maximum length of 255 characters.
+- location: The location of the product.
+- price: The price of the product, which is a number.
+- tags: An array of strings that represent tags associated with the product. This is used to filter products accordingly.
+- owner: A reference to the User who owns the product.
+- buyer: A reference to the User who bought the product.
+- createdAt: A timestamp indicating when the product was created.
+- modifiedAt: A timestamp indicating when the product was last modified.
 
 :pencil2: _Do not forget to include a diagram presenting the relations_
 
 <img src="./uploads/database_model.png" width="1000" height="auto" alt="Image of diagram presenting the relations"/>
 
 ## Database implementation
-![alt text](image.png)
+
 <details>
 <summary>
 :computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
@@ -185,7 +215,7 @@ https://github.com/laurilako/PWP/tree/main/Database
 
 |                      **Task**                      |    **Student**    | **Estimated time** |
 | :------------------------------------------------: | :---------------: | :----------------: |
-| Database design, implementation |  Konsta Laurila   |         8          |
+|          Database design, implementation           |  Konsta Laurila   |         8          |
 | Writing documentation, planning, research on topic |   Bishwas Wagle   |         0          |
 | Writing documentation, planning, research on topic |  Kurosh Husseini  |         6          |
 | Writing documentation, planning, research on topic | Aleksi Illikainen |         0          |
