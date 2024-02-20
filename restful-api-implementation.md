@@ -172,9 +172,6 @@ Through functional testing, we identified instances where the API returned gener
 
 **Inconsistent Response Codes:**
 We observed inconsistencies in the response codes returned by the API for similar scenarios. By standardizing response codes across endpoints, we improved the predictability and consistency of the API's behavior, leading to a better user experience.
-
-**Boundary Cases Handling:**
-Functional testing uncovered gaps in handling boundary cases, such as handling extremely large or small input values. By addressing these edge cases, we bolstered the API's resilience and mitigated the risk of unexpected behavior.
 ---
 
 ## REST conformance
