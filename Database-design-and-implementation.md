@@ -88,7 +88,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | user          | User             | User associated with the auth session.             |                  |
 | api_key       | string (max 255) | API key for the auth session.                      |                  |
 | createdAt     | timestamp        | Timestamp when the auth session was created.       |                  |
-| modifiedAt    | timestamp        | Timestamp when the auth session was last modified. |                  |
+| updatedOn     | timestamp        | Timestamp when the auth session was last modified. |                  |
 
 ### Relationships
 
@@ -102,7 +102,7 @@ Attributes:
 - user: A reference to the User associated with the authentication session.
 - api_key: A string that represents the API key for the authentication session, with a maximum length of 255 characters.
 - createdAt: A timestamp indicating when the authentication session was created.
-- modifiedAt: A timestamp indicating when the authentication session was last modified.
+- updatedOn: A timestamp indicating when the authentication session was last modified.
 
 ## User
 
@@ -152,7 +152,7 @@ Attributes:
 | owner         | User             | User who owns the product.                    |                  |
 | Buyer         | User             | User who bought the product.                  |                  |
 | createdAt     | timestamp        | Timestamp when the product was created.       |                  |
-| modifiedAt    | timestamp        | Timestamp when the product was last modified. |                  |
+| updatedOn     | timestamp        | Timestamp when the product was last modified. |                  |
 
 ### Relationships
 
@@ -170,7 +170,7 @@ Attributes:
 - owner: A reference to the User who owns the product.
 - buyer: A reference to the User who bought the product.
 - createdAt: A timestamp indicating when the product was created.
-- modifiedAt: A timestamp indicating when the product was last modified.
+- updatedOn: A timestamp indicating when the product was last modified.
 
 :pencil2: _Do not forget to include a diagram presenting the relations_
 
