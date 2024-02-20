@@ -172,6 +172,7 @@ Through functional testing, we identified instances where the API returned gener
 
 **Inconsistent Response Codes:**
 We observed inconsistencies in the response codes returned by the API for similar scenarios. By standardizing response codes across endpoints, we improved the predictability and consistency of the API's behavior, leading to a better user experience.
+
 ---
 
 ## REST conformance
