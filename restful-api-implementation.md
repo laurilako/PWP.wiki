@@ -133,7 +133,43 @@ In this section it is your responsibility that your API handles requests correct
 
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+* The repository contains functional test code written in Python using the pytest framework.
+* Test cases are well-documented with comments to explain the purpose of each test scenario.
+* Examples of tests include:
+** Testing user registration with valid and invalid inputs.
+** Testing authentication endpoints with correct and incorrect credentials.
+** Testing CRUD operations on various resource endpoints.
+** Testing edge cases such as boundary values and null inputs.
+* External Libraries Used:
+* * pytest: version 8.0.0
+* * requests: version 2.31.0
+* Dependencies:
+* * Python 3.9.6
+* * pytest 8.0.0
+* * requests 2.31.0
 
+* Functional testing revealed several key errors that were addressed:
+* * Input Validation Errors: Identified and fixed issues where the API failed to validate user inputs properly.
+* * Error Handling Flaws: Improved error handling logic to provide clear and informative error messages.
+* * Inconsistent Response Codes: Ensured consistent HTTP status codes across all API endpoints.
+* * Boundary Cases Handling: Implemented handling for edge cases and boundary conditions to enhance reliability.
+
+**Reflection on Main Errors Detected and Solved:**
+Functional testing played a pivotal role in enhancing the robustness and reliability of the RESTful API implementation. By systematically testing various endpoints and scenarios, we were able to uncover and address several critical errors, including:
+
+**Input Validation Errors:**
+For example, we discovered that the API did not validate email addresses properly during user registration, leading to potential security vulnerabilities. This issue was rectified by implementing robust input validation logic.
+
+**Error Handling Flaws:**
+Through functional testing, we identified instances where the API returned generic error messages without providing actionable information to the client. By refining error handling mechanisms, we ensured that users receive meaningful error responses that aid in troubleshooting.
+
+**Inconsistent Response Codes:**
+We observed inconsistencies in the response codes returned by the API for similar scenarios. By standardizing response codes across endpoints, we improved the predictability and consistency of the API's behavior, leading to a better user experience.
+
+**Boundary Cases Handling:**
+Functional testing uncovered gaps in handling boundary cases, such as handling extremely large or small input values. By addressing these edge cases, we bolstered the API's resilience and mitigated the risk of unexpected behavior.
+
+In conclusion, functional testing served as a critical tool for validating the correctness and reliability of the RESTful API implementation. Through rigorous testing and diligent error resolution, we were able to deliver a high-quality API that meets user expectations and industry standards.
 ---
 
 ## REST conformance
@@ -150,29 +186,29 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 </details>
 
 ---
-**1. Addressability**:
+
+:pencil2: *Write your text here*
+Addressability:
 Addressability in REST refers to the ability to address and uniquely identify resources using URIs (Uniform Resource Identifiers).
 In the API, each resource is represented by a unique URI. For example:
-* ```/users/``` represents the collection of users.
-* ```/users/{user_id}``` represents a specific user identified by ```user_id```.
-* ```/products/``` represents the collection of products.
-* /products/{product_id} represents a specific product identified by ```product_id```.
+/users/ represents the collection of users.
+/users/{user_id} represents a specific user identified by user_id.
+/products/ represents the collection of products.
+/products/{product_id} represents a specific product identified by product_id.
 These URIs allow clients to address and interact with individual resources using standard HTTP methods.
-
-**2. Uniform Interface:**
+Uniform Interface:
 The uniform interface in REST ensures that all components interact with resources in a consistent manner.
 HTTP methods such as GET, POST, PUT, DELETE are used consistently to perform operations on resources.
 Examples of how each HTTP method works in the API:
-* **GET**: Used to retrieve resource representations. For example, retrieving a list of users (GET ```/users/```) or a specific user (GET ```/users/{user_id}```).
-* **POST**: Used to create new resources. For example, creating a new user (POST ```/users/```) or adding a product to favorites (POST ```/products/{product_id}/favourite/add```).
-* **PUT**: Used to update existing resources. For example, updating user information (PUT ```/users/{user_id}```) or modifying a product (PUT ```/products/{product_id}```).
-* **DELETE**: Used to delete resources. For example, deleting a user (DELETE ```/users/{user_id}```) or removing a product from favorites (DELETE ```/products/{product_id}/favourite/remove```).
-
-**3. Statelessness:**
+GET: Used to retrieve resource representations. For example, retrieving a list of users (GET /users/) or a specific user (GET /users/{user_id}).
+POST: Used to create new resources. For example, creating a new user (POST /users/) or adding a product to favorites (POST /products/{product_id}/favourite/add).
+PUT: Used to update existing resources. For example, updating user information (PUT /users/{user_id}) or modifying a product (PUT /products/{product_id}).
+DELETE: Used to delete resources. For example, deleting a user (DELETE /users/{user_id}) or removing a product from favorites (DELETE /products/{product_id}/favourite/remove).
+Statelessness:
 Statelessness in REST means that each request from a client to the server must contain all the information necessary to understand and process the request.
 The server does not store any client state between requests. Each request is independent and self-contained.
 In the API, each request contains all the required information for the server to process it.
-For example, when a client sends a request to delete a user (```DELETE /users/{user_id}```), the request contains the user_id in the URI, and the server can process the request based solely on this information without relying on any previous interactions.
+For example, when a client sends a request to delete a user (DELETE /users/{user_id}), the request contains the user_id in the URI, and the server can process the request based solely on this information without relying on any previous interactions.
 By adhering to these principles, the API provides a consistent, predictable, and scalable architecture for clients to interact with resources over HTTP.
 
 
