@@ -163,7 +163,7 @@ Attributes:
 ### Relationships
 
 - **Products.owner** `<` **username (unique field from User identifies owner)**
-- **Products.buyer** ´<´ **username (unique field from User that identifies buyer)**
+- **Products.buyer** `<` **username (unique field from User that identifies buyer)**
 
 ## Explanation of the table
 
