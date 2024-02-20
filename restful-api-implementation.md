@@ -133,26 +133,33 @@ In this section it is your responsibility that your API handles requests correct
 
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
-* The repository contains functional test code written in Python using the pytest framework.
-* Test cases are well-documented with comments to explain the purpose of each test scenario.
+
+The repository contains functional test code written in Python using the pytest framework. Test cases are well-documented with comments to explain the purpose of each test scenario.
+
 * Examples of tests include:
-** Testing user registration with valid and invalid inputs.
-** Testing authentication endpoints with correct and incorrect credentials.
-** Testing CRUD operations on various resource endpoints.
-** Testing edge cases such as boundary values and null inputs.
+* * Testing user registration with valid and invalid inputs.
+* * Testing authentication endpoints with correct and incorrect credentials.
+* * Testing CRUD operations on various resource endpoints.
+* * Testing edge cases such as boundary values and null inputs.
+
 * External Libraries Used:
 * * pytest: version 8.0.0
 * * requests: version 2.31.0
+
 * Dependencies:
 * * Python 3.9.6
 * * pytest 8.0.0
 * * requests 2.31.0
 
 * Functional testing revealed several key errors that were addressed:
-* * Input Validation Errors: Identified and fixed issues where the API failed to validate user inputs properly.
-* * Error Handling Flaws: Improved error handling logic to provide clear and informative error messages.
-* * Inconsistent Response Codes: Ensured consistent HTTP status codes across all API endpoints.
-* * Boundary Cases Handling: Implemented handling for edge cases and boundary conditions to enhance reliability.
+* * **Input Validation Errors:** 
+Identified and fixed issues where the API failed to validate user inputs properly.
+* * **Error Handling Flaws:** 
+Improved error handling logic to provide clear and informative error messages.
+* * **Inconsistent Response Codes: **
+Ensured consistent HTTP status codes across all API endpoints.
+* *** Boundary Cases Handling:** 
+Implemented handling for edge cases and boundary conditions to enhance reliability.
 
 **Reflection on Main Errors Detected and Solved:**
 Functional testing played a pivotal role in enhancing the robustness and reliability of the RESTful API implementation. By systematically testing various endpoints and scenarios, we were able to uncover and address several critical errors, including:
