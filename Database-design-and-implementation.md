@@ -182,7 +182,7 @@ Attributes:
 
 :pencil2: _Do not forget to include a diagram presenting the relations_
 
-<img src="./uploads/database_model.png" width="1000" height="auto" alt="Image of diagram presenting the relations"/>
+<img src="./uploads/database_schema.png" width="1000" height="auto" alt="Image of diagram presenting the relations"/>
 
 ## Database implementation
 
