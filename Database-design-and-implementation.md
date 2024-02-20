@@ -85,7 +85,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | **Attribute** | **Type**         | **Description**                                    | **Restrictions** |
 | ------------- | ---------------- | -------------------------------------------------- | ---------------- |
 | id            | string (max 255) | Unique identifier for the auth session.            | PRIMARY KEY      |
-| user          | User             | User associated with the auth session.             |                  |
+| user          | dbref to User             | User associated with the auth session.             |                  |
 | api_key       | string (max 255) | API key for the auth session.                      |                  |
 | createdAt     | timestamp        | Timestamp when the auth session was created.       |                  |
 | updatedOn     | timestamp        | Timestamp when the auth session was last modified. |                  |
@@ -115,48 +115,55 @@ Attributes:
 | email         | string (max 255)           | Email address of the user, must be unique.                                        | UNIQUE           |
 | password      | string (max 255)           | Encrypted password of the user. Must include on upper letter character and number |                  |
 | reviewStat    | float                      | Review statistics of the user.                                                    |                  |
-| products      | array of products          | Product posted by the user for sell.                                              |                  |
+| createdProducts      | array of references to product          | Products posted by the user for sell.                                              |                  |
+| purchasedProducts      | array of references to product          | Products purchased by user                                             |                  |
 | favourites    | array of strings (max 255) | product ids marked as favorite by the user.                                       |                  |
+| createdAt     | timestamp        | Timestamp when the user was created.       |                  |
+| updatedOn     | timestamp        | Timestamp when the user was last modified. |                  |
 
 ### Relationships
 
-- **User.products** `<` **Products**
-- **User.favourites** `<` **Products.id**
+- **User.createdProducts** `<` **Product.id**
+- **User.purchasedProducts** `<` **Product.id**
+- **User.favourites** `<` **Product.id**
 
 ## Explanation of the table
 
 **Note: This is saparate table**
 Attributes:
 
-- id: A unique identifier for the user, which is a string with a maximum length of 255 characters. It is the primary key for the User table.
-- username: The username of the user, which is a string with a maximum length of 255 characters.
+- id: A unique identifier (ObjectId in MongoDB) for the user. It is the primary key for the User table.
+- username: The Unique username of the user, which is a string with a maximum length of 255 characters.
 - phoneNumber: The contact number of the user, which is a string with a maximum length of 255 characters and must be unique.
 - address: The address of the user, which is a string with a maximum length of 255 characters.
-- email: The email address of the user, which is a string with a maximum length of 255 characters and must be unique.
+- email: email address of the user, which is a string with a maximum length of 255 characters and must be unique.
 - password: The encrypted password of the user, which is a string with a maximum length of 255 characters.
 - reviewStat: The review statistics of the user, which is a floating-point number.
-- products: An array of products that represent products posted by the user for sale. Technically when user posts a product its information is added to the table which
-- favorites: An array of strings that contains ids of products added to the favorites
+- createdProducts: An array of products that represent products posted by the user for sale. Technically when user posts a product its DbReference is added to the this array.
+- purchasedProducts: An array of DbReferences to Products that user has purchased.
+- favorites: An array of DbReferences to Products user has added to favourites.
 
-## Product
+## ProductListing
 
 | **Attribute** | **Type**         | **Description**                               | **Restrictions** |
 | ------------- | ---------------- | --------------------------------------------- | ---------------- |
 | id            | string (max 255) | Unique identifier for the product.            | PRIMARY KEY      |
-| name          | string (max 255) | Name of the product.                          | UNIQUE           |
+| name          | string (max 255) | Name of the product.                          | UNIQUE, REQUIRED           |
 | images        | array of strings | Images of the product.                        |                  |
-| description   | string (max 255) | Description of the product.                   |                  |
-| location      | location         | Location of the product.                      |                  |
-| price         | number           | Price of the product.                         |                  |
-| tags          | array of strings | Tags associated with the product.             |                  |
-| owner         | User             | User who owns the product.                    |                  |
-| Buyer         | User             | User who bought the product.                  |                  |
-| createdAt     | timestamp        | Timestamp when the product was created.       |                  |
-| updatedOn     | timestamp        | Timestamp when the product was last modified. |                  |
+| description   | string (max 255) | Description of the product.                   | REQUIRED                 |
+| location      | location         | Location of the product.                      | REQUIRED                 |
+| price         | number           | Price of the product.                         | REQUIRED                 |
+| tags          | array of strings | Tags associated with the product.             | REQUIRED                 |
+| owner         | username             | username who owns the product (created).  | REQUIRED                  |
+| buyer         | username             | username who bought the product.          |                  |
+| createdAt     | timestamp        | Timestamp when the product was created.       | REQUIRED                 |
+| updatedOn     | timestamp        | Timestamp when the product was last modified. | REQUIRED                 |
+| sold| boolean        | Boolean to hold status is the product sold | REQUIRED, DEFAULT=FALSE                  |
 
 ### Relationships
 
-- **Products.owner** `<` **User**
+- **Products.owner** `<` **username (unique field from User identifies owner)**
+- **Products.buyer** ´<´ **username (unique field from User that identifies buyer)**
 
 ## Explanation of the table
 
@@ -167,10 +174,11 @@ Attributes:
 - location: The location of the product.
 - price: The price of the product, which is a number.
 - tags: An array of strings that represent tags associated with the product. This is used to filter products accordingly.
-- owner: A reference to the User who owns the product.
-- buyer: A reference to the User who bought the product.
+- owner: A reference to the User (username) who owns the product.
+- buyer: A reference to the User (username) who bought the product.
 - createdAt: A timestamp indicating when the product was created.
 - updatedOn: A timestamp indicating when the product was last modified.
+- sold: A boolean that holds status if the product is sold or not
 
 :pencil2: _Do not forget to include a diagram presenting the relations_
 
@@ -215,7 +223,7 @@ https://github.com/laurilako/PWP/tree/main/Database
 
 |                      **Task**                      |    **Student**    | **Estimated time** |
 | :------------------------------------------------: | :---------------: | :----------------: |
-|          Database design, implementation           |  Konsta Laurila   |         8          |
+|          Database design, implementation           |  Konsta Laurila   |         10          |
 | Writing documentation, planning, research on topic |   Bishwas Wagle   |         0          |
 | Writing documentation, planning, research on topic |  Kurosh Husseini  |         6          |
 | Writing documentation, planning, research on topic | Aleksi Illikainen |         0          |
