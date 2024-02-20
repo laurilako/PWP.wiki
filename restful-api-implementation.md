@@ -241,9 +241,16 @@ Write a short rationale of how URL converters are used, including your thoughts 
 </details>
 
 ---
+URL converters in Flask are used to capture dynamic values from the URL path and pass them as parameters to view functions. They provide a flexible way to define routes that can handle varying inputs. The main rationale behind using URL converters is to make the URL paths more expressive and to extract specific data from the URL for processing within the application.
 
-:pencil2: *Write your text here*
+In the provided API, several URL parameters are utilized with converters:
 
+**1. User Routes:**
+* ```/users/<string:username>```: The ```username``` parameter is captured using the ```<string>``` converter, allowing for any text string in the URL path.
+
+**2. Product Routes:**
+* ```/products/<string:pid>```: The ```pid``` parameter is captured using the ```<string>``` converter, enabling the handling of product IDs as text strings.
+* ```/products/<product_id>/favourite/add``` and ```/products/<product_id>/favourite/remove```: The ```product_id``` parameter is captured as a string, which is then converted to an object ID within the view functions.
 ---
 
 ### Schema Validation
