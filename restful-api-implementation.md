@@ -150,8 +150,6 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 </details>
 
 ---
-
-:pencil2: *Write your text here*
 **1. Addressability**:
 Addressability in REST refers to the ability to address and uniquely identify resources using URIs (Uniform Resource Identifiers).
 In the API, each resource is represented by a unique URI. For example:
@@ -160,6 +158,7 @@ In the API, each resource is represented by a unique URI. For example:
 * ```/products/``` represents the collection of products.
 * /products/{product_id} represents a specific product identified by ```product_id```.
 These URIs allow clients to address and interact with individual resources using standard HTTP methods.
+
 **2. Uniform Interface:**
 The uniform interface in REST ensures that all components interact with resources in a consistent manner.
 HTTP methods such as GET, POST, PUT, DELETE are used consistently to perform operations on resources.
@@ -168,6 +167,7 @@ Examples of how each HTTP method works in the API:
 * **POST**: Used to create new resources. For example, creating a new user (POST ```/users/```) or adding a product to favorites (POST ```/products/{product_id}/favourite/add```).
 * **PUT**: Used to update existing resources. For example, updating user information (PUT ```/users/{user_id}```) or modifying a product (PUT ```/products/{product_id}```).
 * **DELETE**: Used to delete resources. For example, deleting a user (DELETE ```/users/{user_id}```) or removing a product from favorites (DELETE ```/products/{product_id}/favourite/remove```).
+
 **3. Statelessness:**
 Statelessness in REST means that each request from a client to the server must contain all the information necessary to understand and process the request.
 The server does not store any client state between requests. Each request is independent and self-contained.
