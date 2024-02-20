@@ -164,7 +164,7 @@ Implemented handling for edge cases and boundary conditions to enhance reliabili
 **Reflection on Main Errors Detected and Solved:**
 Functional testing played a pivotal role in enhancing the robustness and reliability of the RESTful API implementation. By systematically testing various endpoints and scenarios, we were able to uncover and address several critical errors, including:
 
-* **Input Validation Errors:
+* **Input Validation Errors:**
 For example, we discovered that the API did not validate email addresses properly during user registration, leading to potential security vulnerabilities. This issue was rectified by implementing robust input validation logic.
 
 * **Error Handling Flaws:**
