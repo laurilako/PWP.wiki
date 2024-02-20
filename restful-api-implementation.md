@@ -134,7 +134,7 @@ In this section it is your responsibility that your API handles requests correct
 ---
 :pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
 
-The repository contains functional test code written in Python using the pytest framework. Test cases are well-documented with comments to explain the purpose of each test scenario.
+The repository contains functional test code written in Python using the pytest framework. Test cases are well-documented with comments to explain the purpose of each test scenario. Functional testing served as a critical tool for validating the correctness and reliability of the RESTful API implementation. Through rigorous testing and diligent error resolution, we were able to deliver a high-quality API that meets user expectations and industry standards.
 
 * Examples of tests include:
 * * Testing user registration with valid and invalid inputs.
@@ -158,7 +158,7 @@ Identified and fixed issues where the API failed to validate user inputs properl
 Improved error handling logic to provide clear and informative error messages.
 * * **Inconsistent Response Codes: **
 Ensured consistent HTTP status codes across all API endpoints.
-* *** Boundary Cases Handling:** 
+* * ** Boundary Cases Handling: ** 
 Implemented handling for edge cases and boundary conditions to enhance reliability.
 
 **Reflection on Main Errors Detected and Solved:**
@@ -175,8 +175,6 @@ We observed inconsistencies in the response codes returned by the API for simila
 
 **Boundary Cases Handling:**
 Functional testing uncovered gaps in handling boundary cases, such as handling extremely large or small input values. By addressing these edge cases, we bolstered the API's resilience and mitigated the risk of unexpected behavior.
-
-In conclusion, functional testing served as a critical tool for validating the correctness and reliability of the RESTful API implementation. Through rigorous testing and diligent error resolution, we were able to deliver a high-quality API that meets user expectations and industry standards.
 ---
 
 ## REST conformance
