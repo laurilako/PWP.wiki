@@ -85,10 +85,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | **Attribute** | **Type**         | **Description**                                    | **Restrictions** |
 | ------------- | ---------------- | -------------------------------------------------- | ---------------- |
 | id            | string (max 255) | Unique identifier for the auth session.            | PRIMARY KEY      |
-| user          | dbref to User             | User associated with the auth session.             |                  |
-| api_key       | string (max 255) | API key for the auth session.                      |                  |
-| createdAt     | timestamp        | Timestamp when the auth session was created.       |                  |
-| updatedOn     | timestamp        | Timestamp when the auth session was last modified. |                  |
+| user          | dbref to User             | User associated with the auth session.    | REQUIRED                |
+| api_key       | string (max 255) | API key for the auth session.                      | REQUIRED                 |
+| createdAt     | timestamp        | Timestamp when the auth session was created.       | REQUIRED                 |
+| updatedOn     | timestamp        | Timestamp when the auth session was last modified. | REQUIRED                 |
 
 ### Relationships
 
@@ -109,17 +109,17 @@ Attributes:
 | **Attribute** | **Type**                   | **Description**                                                                   | **Restrictions** |
 | ------------- | -------------------------- | --------------------------------------------------------------------------------- | ---------------- |
 | id            | string (max 255)           | Unique identifier for the user.                                                   | PRIMARY KEY      |
-| username      | string (max 255)           | username of the user.                                                             | UNIQUE           |
+| username      | string (max 255)           | username of the user.                                                             | UNIQUE, REQUIRED           |
 | phoneNumber   | string (max 255)           | Contact number of the user, must be unique.                                       | UNIQUE           |
 | address       | string (max 255)           | Address of the user.                                                              |                  |
-| email         | string (max 255)           | Email address of the user, must be unique.                                        | UNIQUE           |
-| password      | string (max 255)           | Encrypted password of the user. Must include on upper letter character and number |                  |
+| email         | string (max 255)           | Email address of the user, must be unique.                                        | UNIQUE, REQUIRED           |
+| password      | string (max 255)           | Encrypted password of the user. Must include on upper letter character and number | REQUIRED                  |
 | reviewStat    | float                      | Review statistics of the user.                                                    |                  |
 | createdProducts      | array of references to product          | Products posted by the user for sell.                                              |                  |
 | purchasedProducts      | array of references to product          | Products purchased by user                                             |                  |
 | favourites    | array of strings (max 255) | product ids marked as favorite by the user.                                       |                  |
-| createdAt     | timestamp        | Timestamp when the user was created.       |                  |
-| updatedOn     | timestamp        | Timestamp when the user was last modified. |                  |
+| createdAt     | timestamp        | Timestamp when the user was created.       | REQUIRED                  |
+| updatedOn     | timestamp        | Timestamp when the user was last modified. | REQUIRED                  |
 
 ### Relationships
 
