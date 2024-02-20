@@ -156,9 +156,9 @@ The repository contains functional test code written in Python using the pytest 
 Identified and fixed issues where the API failed to validate user inputs properly.
 * * **Error Handling Flaws:** 
 Improved error handling logic to provide clear and informative error messages.
-* * **Inconsistent Response Codes: **
+* * **Inconsistent Response Codes:**
 Ensured consistent HTTP status codes across all API endpoints.
-* * ** Boundary Cases Handling: ** 
+* * ** Boundary Cases Handling:** 
 Implemented handling for edge cases and boundary conditions to enhance reliability.
 
 **Reflection on Main Errors Detected and Solved:**
