@@ -60,7 +60,13 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+The SelliX API implements an API for marketplace applications, where clients can query available items in inventory, select favorite items and query users participating in the marketplace. 
+
+The API provided by SelliX could exist in online user to user marketplace applications, where it is responsible for the book-keeping related to item listings, users and favorite products. The API handles and stores the relationships between items, users and favorites. Unauthorized clients are able to only query a list of users and products of the API. Authorized clients are also able to create, update and delete items from the API. 
+
+The API could exist in a normal web application ecosystem, where developers could make their own clients for accessing the API. With these clients users are able to access the API 
+to store data related to marketplace users, products and  transactions. When the authenticated users access the website, they are able to view items listed by other users and get more detailed information about them. Users are also able to  create their own item listing, and leave reviews for the existing items. All of the actions presented are handled indirectly through the API. 
+
 
 ---
 
