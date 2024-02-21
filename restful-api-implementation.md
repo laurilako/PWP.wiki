@@ -56,8 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|Users|/users/|Collection of all users that exist in API|GET|UsersView|
+|User|/users/<username/|Invidual users that exist in API|GET, POST, DELETE, PUT|UserView|
+|Products|/products/|Collection of all products created in the API|GET, POST|Products|
+|Product|/products/<product>|Invidual products available in the API|GET, POST, DELETE, PUT|Product|
+|Purchased products|/purchased_products/|All of the products purchased by single user|GET|PurchasedProducts|
+|Favorites|/products/favorites/|Products favorited by single user|GET|UserFavorites|
 
 ---
 
@@ -299,8 +303,21 @@ Explain your authentication scheme here. Describe the authentication requirement
 </details>
 
 ---
+When client creates an account to the API, they are given an API key. The API key is generated from information given at registration, and is then generated as JWT Token. Client is then responsible for the handling of the API key. When client makes a request which requires the API key, they should include it in X-API-KEY header. The header is checked for the API key and validated from the database. If the key is valid, client is allowed to perform the request.
 
-:pencil2: *Write your text here*
+
+**1. User Routes:**
+* ```/users/```: Users can be queried and created without key.
+* ```/users/<username>```: GET, PUT and DELETE methods require valid key.
+
+**2. Product Routes:**
+* ```/products/```: GET does not require API key. POST does require API key.
+* ```/products/<string:pid>```: PUT, GET and DELETE all require API key. 
+
+**3. Favorite Routes:**
+* ```/products/<product_id>/favourite/add```: All methods require API key.
+* ```/products/<product_id>/favourite/remove```: All methods require API key
+---
 
 ---
 
