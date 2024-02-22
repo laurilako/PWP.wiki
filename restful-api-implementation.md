@@ -270,7 +270,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+The API uses schemas created with marshmallow library for validating the input data. Schemas exist for both ```User``` and ```Product``` models. How each field is validated is pretty straight forward. String fields such as name and description are validated as strings. Same for other datatypes like floats, datetimes and lists.
 
 ---
 
@@ -308,15 +308,21 @@ When client creates an account to the API, they are given an API key. The API ke
 
 **1. User Routes:**
 * ```/users/```: Users can be queried and created without key.
+  * Anyone should be able to query list of usernames in API.
 * ```/users/<username>```: GET, PUT and DELETE methods require valid key.
+  * As querying single user reveals more critical information, it should be hidden from unauthenticated clients.
 
 **2. Product Routes:**
 * ```/products/```: GET does not require API key. POST does require API key.
+  * Anyone should be able to query the list of products available in the API, so that the client can see products before registering. Creating them is reserved for only authenticated clients, so that the API is not full of spam. 
 * ```/products/<string:pid>```: PUT, GET and DELETE all require API key. 
+  * Authentication is required for updating and deleting product, so that clients are unauthorized can not cause harm by modifying existing products.
 
 **3. Favorite Routes:**
 * ```/products/<product_id>/favourite/add```: All methods require API key.
+  * Only clients who exist in the API can have favorite items
 * ```/products/<product_id>/favourite/remove```: All methods require API key
+  * Only clients who exist in the API can have favorite items
 ---
 
 ---
