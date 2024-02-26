@@ -57,7 +57,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |Users|/users/|Collection of all users in API|GET|UsersView|
-|User|/users/<username/|Individual user in API|GET, POST, DELETE, PUT|UserView|
+|User|/users/<username>/|Individual user in API|GET, POST, DELETE, PUT|UserView|
 |Products|/products/|Collection of all products created in the API|GET, POST|Products|
 |Product|/products/<product>|Invidual product in API|GET, POST, DELETE, PUT|Product|
 |Purchased products|/purchased_products/|All of the products purchased by single user|GET|PurchasedProducts|
