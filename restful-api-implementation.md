@@ -56,10 +56,10 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Users|/users/|Collection of all users that exist in API|GET|UsersView|
-|User|/users/<username/|Invidual users that exist in API|GET, POST, DELETE, PUT|UserView|
+|Users|/users/|Collection of all users in API|GET|UsersView|
+|User|/users/<username/|Individual user in API|GET, POST, DELETE, PUT|UserView|
 |Products|/products/|Collection of all products created in the API|GET, POST|Products|
-|Product|/products/<product>|Invidual products available in the API|GET, POST, DELETE, PUT|Product|
+|Product|/products/<product>|Invidual product in API|GET, POST, DELETE, PUT|Product|
 |Purchased products|/purchased_products/|All of the products purchased by single user|GET|PurchasedProducts|
 |Favorites|/products/favorites/|Products favorited by single user|GET|UserFavorites|
 
@@ -270,7 +270,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-The API uses schemas created with marshmallow library for validating the input data. Schemas exist for both ```User``` and ```Product``` models. How each field is validated is pretty straight forward. String fields such as name and description are validated as strings. Same for other datatypes like floats, datetimes and lists.
+The API uses schemas which are created with marshmallow library. These schemas are used for validating data included in requests. Schemas exist for ```User``` and ```Product``` models. Each field is validated according to its type definition in the database model. String fields such as ```name``` and ```description``` are validated as ordinary strings. Same logic is applied to other types such as float. Some special fields exists though. For example, images are validated as list of strings where the strings represent the path to the image.
 
 ---
 
@@ -303,7 +303,11 @@ Explain your authentication scheme here. Describe the authentication requirement
 </details>
 
 ---
-When client creates an account to the API, they are given an API key. The API key is generated from information given at registration, and is then generated as JWT Token. Client is then responsible for the handling of the API key. When client makes a request which requires the API key, they should include it in X-API-KEY header. The header is checked for the API key and validated from the database. If the key is valid, client is allowed to perform the request.
+When client creates an account to the API, they are given an API key in the response from registration. The API key is JWT token generated from information given at registration. 
+
+Client is then responsible for the handling of the API key, for example client is responsiple for ensuring that the API key is included in the request that requires authentication.
+
+When client makes a request which requires authentication, the API key is expected to be include in X-API-KEY header. The header is checked for the API key and validated from the database. If the key is valid, client is allowed to perform the request. Otherwise access is denied. For requests that require client information, the API key is also used to control that clients can only modify their own information.
 
 
 **1. User Routes:**
