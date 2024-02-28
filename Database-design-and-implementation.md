@@ -85,10 +85,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | **Attribute** | **Type**         | **Description**                                    | **Restrictions** |
 | ------------- | ---------------- | -------------------------------------------------- | ---------------- |
 | id            | string (max 255) | Unique identifier for the auth session.            | PRIMARY KEY      |
-| user          | dbref to User             | User associated with the auth session.    | REQUIRED                |
-| api_key       | string (max 255) | API key for the auth session.                      | REQUIRED                 |
-| createdAt     | timestamp        | Timestamp when the auth session was created.       | REQUIRED                 |
-| updatedOn     | timestamp        | Timestamp when the auth session was last modified. | REQUIRED                 |
+| user          | dbref to User    | User associated with the auth session.             | REQUIRED         |
+| api_key       | string (max 255) | API key for the auth session.                      | REQUIRED         |
+| createdAt     | timestamp        | Timestamp when the auth session was created.       | REQUIRED         |
+| updatedOn     | timestamp        | Timestamp when the auth session was last modified. | REQUIRED         |
 
 ### Relationships
 
@@ -106,20 +106,20 @@ Attributes:
 
 ## User
 
-| **Attribute** | **Type**                   | **Description**                                                                   | **Restrictions** |
-| ------------- | -------------------------- | --------------------------------------------------------------------------------- | ---------------- |
-| id            | string (max 255)           | Unique identifier for the user.                                                   | PRIMARY KEY      |
-| username      | string (max 255)           | username of the user.                                                             | UNIQUE, REQUIRED           |
-| phoneNumber   | string (max 255)           | Contact number of the user, must be unique.                                       | UNIQUE           |
-| address       | string (max 255)           | Address of the user.                                                              |                  |
-| email         | string (max 255)           | Email address of the user, must be unique.                                        | UNIQUE, REQUIRED           |
-| password      | string (max 255)           | Encrypted password of the user. Must include on upper letter character and number | REQUIRED                  |
-| reviewStat    | float                      | Review statistics of the user.                                                    |                  |
-| createdProducts      | array of references to product          | Products posted by the user for sell.                                              |                  |
-| purchasedProducts      | array of references to product          | Products purchased by user                                             |                  |
-| favourites    | array of strings (max 255) | product ids marked as favorite by the user.                                       |                  |
-| createdAt     | timestamp        | Timestamp when the user was created.       | REQUIRED                  |
-| updatedOn     | timestamp        | Timestamp when the user was last modified. | REQUIRED                  |
+| **Attribute**     | **Type**                       | **Description**                                                                   | **Restrictions** |
+| ----------------- | ------------------------------ | --------------------------------------------------------------------------------- | ---------------- |
+| id                | string (max 255)               | Unique identifier for the user.                                                   | PRIMARY KEY      |
+| username          | string (max 255)               | username of the user.                                                             | UNIQUE, REQUIRED |
+| phoneNumber       | string (max 255)               | Contact number of the user, must be unique.                                       | UNIQUE           |
+| address           | string (max 255)               | Address of the user.                                                              |                  |
+| email             | string (max 255)               | Email address of the user, must be unique.                                        | UNIQUE, REQUIRED |
+| password          | string (max 255)               | Encrypted password of the user. Must include on upper letter character and number | REQUIRED         |
+| reviewStat        | float                          | Review statistics of the user.                                                    |                  |
+| createdProducts   | array of references to product | Products posted by the user for sell.                                             |                  |
+| purchasedProducts | array of references to product | Products purchased by user                                                        |                  |
+| favourites        | array of strings (max 255)     | product ids marked as favorite by the user.                                       |                  |
+| createdAt         | timestamp                      | Timestamp when the user was created.                                              | REQUIRED         |
+| updatedOn         | timestamp                      | Timestamp when the user was last modified.                                        | REQUIRED         |
 
 ### Relationships
 
@@ -145,20 +145,20 @@ Attributes:
 
 ## ProductListing
 
-| **Attribute** | **Type**         | **Description**                               | **Restrictions** |
-| ------------- | ---------------- | --------------------------------------------- | ---------------- |
-| id            | string (max 255) | Unique identifier for the product.            | PRIMARY KEY      |
-| name          | string (max 255) | Name of the product.                          | UNIQUE, REQUIRED           |
-| images        | array of strings | Images of the product.                        |                  |
-| description   | string (max 255) | Description of the product.                   | REQUIRED                 |
-| location      | location         | Location of the product.                      | REQUIRED                 |
-| price         | number           | Price of the product.                         | REQUIRED                 |
-| tags          | array of strings | Tags associated with the product.             | REQUIRED                 |
-| owner         | username             | username who owns the product (created).  | REQUIRED                  |
-| buyer         | username             | username who bought the product.          |                  |
-| createdAt     | timestamp        | Timestamp when the product was created.       | REQUIRED                 |
-| updatedOn     | timestamp        | Timestamp when the product was last modified. | REQUIRED                 |
-| sold| boolean        | Boolean to hold status is the product sold | REQUIRED, DEFAULT=FALSE                  |
+| **Attribute** | **Type**         | **Description**                               | **Restrictions**        |
+| ------------- | ---------------- | --------------------------------------------- | ----------------------- |
+| id            | string (max 255) | Unique identifier for the product.            | PRIMARY KEY             |
+| name          | string (max 255) | Name of the product.                          | UNIQUE, REQUIRED        |
+| images        | array of strings | Images of the product.                        |                         |
+| description   | string (max 255) | Description of the product.                   | REQUIRED                |
+| location      | location         | Location of the product.                      | REQUIRED                |
+| price         | number           | Price of the product.                         | REQUIRED                |
+| tags          | array of strings | Tags associated with the product.             | REQUIRED                |
+| owner         | username         | username who owns the product (created).      | REQUIRED                |
+| buyer         | username         | username who bought the product.              |                         |
+| createdAt     | timestamp        | Timestamp when the product was created.       | REQUIRED                |
+| updatedOn     | timestamp        | Timestamp when the product was last modified. | REQUIRED                |
+| sold          | boolean          | Boolean to hold status is the product sold    | REQUIRED, DEFAULT=FALSE |
 
 ### Relationships
 
@@ -223,7 +223,7 @@ https://github.com/laurilako/PWP/tree/main/Database
 
 |                      **Task**                      |    **Student**    | **Estimated time** |
 | :------------------------------------------------: | :---------------: | :----------------: |
-|          Database design, implementation           |  Konsta Laurila   |         10          |
+|          Database design, implementation           |  Konsta Laurila   |         10         |
 | Writing documentation, planning, research on topic |   Bishwas Wagle   |         0          |
-| Writing documentation, planning, research on topic |  Kurosh Husseini  |         6          |
+| Writing documentation, planning, research on topic |  Kurosh Husseini  |         10         |
 | Writing documentation, planning, research on topic | Aleksi Illikainen |         0          |
