@@ -353,6 +353,6 @@ When client makes a request which requires authentication, the API key is expect
 | **Task** |   **Student**   | **Estimated time** |
 | :------: | :-------------: | :----------------: |
 |  Cache   | Kurosh Husseini |         1          |
-|          |                 |                    |
+|  Implementing API | Konsta Laurila | 12 |
 |          |                 |                    |
 |          |                 |                    |
