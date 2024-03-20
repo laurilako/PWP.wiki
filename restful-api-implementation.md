@@ -354,5 +354,5 @@ When client makes a request which requires authentication, the API key is expect
 | :------: | :-------------: | :----------------: |
 |  Cache   | Kurosh Husseini |         1          |
 |  Implementing API | Konsta Laurila | 12 |
-|          |                 |                    |
+| User routes and unit tests| Aleksi Illikainen | 7 |
 |          |                 |                    |
