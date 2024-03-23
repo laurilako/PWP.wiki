@@ -61,9 +61,7 @@ Include a state diagram of your application, with all the application states. Ea
 </details>
 
 ---
-
-:pencil2: *Draw here your state machine diagram*
-
+![diagram-export-23 3 2024-13 29 53](https://github.com/laurilako/PWP/assets/44393608/b85b4b44-46a1-496a-992a-c7dbdfc2e495)
 ---
 
 ## API Documentation
@@ -97,8 +95,7 @@ For all resources you must cover:
 
 ---
 
-
-:pencil2: <em>Put the link to your API documentation here</em>
+The API documentation is available on swagger-ui at location `http://127.0.0.1:8000/swagger-ui`, when running main.py.
 
 
 ---
@@ -116,10 +113,7 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 </details>
 
 ---
-
-:pencil2: <em>Write your text here </em>
-
-
+We chose Mason for hypermedia. It was chosen because of the course exercises.
 ---
 
 ## Resources allocation
