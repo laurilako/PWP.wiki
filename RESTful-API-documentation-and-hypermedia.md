@@ -119,7 +119,7 @@ We chose Mason for hypermedia. It was chosen because of the course exercises.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|API Documentation|Kurosh Husseini|3| 
 |||| 
 |||| 
 |||| 
