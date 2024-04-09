@@ -115,21 +115,16 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ---
 We chose Mason for hypermedia. It was chosen because of the course exercises.
 
-Hypermedia Implementation Documentation
-
-Justification on Hypermedia Implementation
 
 Our API leverages hypermedia as a means to enhance the discoverability, flexibility, and navigability of resources. Hypermedia-driven APIs enable clients to dynamically interact with resources by following links provided in API responses. This approach promotes loose coupling between clients and the server, allowing for easier evolution of the API over time.
 
-Chosen Media Type:
 
-We have opted for the Mason media type for implementing hypermedia in our API. Mason is a hypermedia type that extends JSON with conventions for linking resources and actions. We chose Mason due to its simplicity, readability, and compatibility with JSON-based APIs. By using Mason, we can provide clients with structured metadata, including links to related resources and controls for performing actions.
+We chose the Mason media type for implementing hypermedia in our API primarily because it was chosen for the course exercises.  We chose Mason due to its simplicity, readability, and compatibility with JSON-based APIs. By using Mason, we can provide clients with structured metadata, including links to related resources and controls for performing actions.
 
 Custom Link Relations:
 
-mumeta:delete-product-listing:
-Reasoning: We have defined this custom link relation to indicate the action of deleting a product listing resource. While the IANA standard provides generic link relations, there isn't a specific relation for deleting resources. Therefore, we introduced this custom relation to explicitly convey the delete action, enhancing the clarity and specificity of API interactions.
-Achieving Connectedness:
+`mumeta:delete-product-listing:`
+We have defined this custom link relation to indicate the action of deleting a product listing resource. While the IANA standard provides generic link relations, there isn't a specific relation for deleting resources. Therefore, we introduced this custom relation to explicitly convey the delete action, enhancing the clarity and specificity of API interactions.
 
 Connectedness in our API is achieved through the inclusion of hypermedia controls (links) in API responses. Each resource representation includes links to related resources and actions, enabling clients to navigate through the API dynamically. By following these links, clients can discover and interact with other resources without prior knowledge of their URIs or specific endpoints. This hypermedia-driven approach fosters a more intuitive and adaptable API experience, facilitating seamless client-server communication.
 
@@ -142,9 +137,9 @@ Example Implementation:
   "price": 100.00,
   "description": "Lorem ipsum dolor sit amet.",
   "_links": {
-    "self": { "href": "/products/12345" },
-    "edit": { "href": "/products/12345", "method": "PUT" },
-    "delete": { "href": "/products/12345", "method": "DELETE" }
+    "self": { "href": "/products/uasdh83u8u923" },
+    "edit": { "href": "/products/shdjiw8734898", "method": "PUT" },
+    "delete": { "href": "/products/hwjwe3u48293", "method": "DELETE" }
   }
 }
 ```
