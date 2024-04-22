@@ -354,5 +354,5 @@ When client makes a request which requires authentication, the API key is expect
 | :------: | :-------------: | :----------------: |
 |  Cache, API Documentation, API implementation, Creating routes, Choosing dependencies and installing them such as Marshmellow, folder structure, refactoring, fixing circular importing    | Kurosh Husseini |         15          |
 |  Implementing API | Konsta Laurila | 12 |
-| User routes and unit tests| Aleksi Illikainen | 7 |
+| User routes and unit tests| Aleksi Illikainen | 20 |
 |          |                 |                    |
