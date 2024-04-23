@@ -3,7 +3,9 @@
 This is not part of the report. However, project management and exercises are part of the course evaluation.
 
 # Project management
+
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Project management</strong>
@@ -17,6 +19,12 @@ This section should not contain anything. Just be sure that meeting notes and re
 
 ---
 
+- Used agile methodologies to build the application.
+- Weekly meetings for planning and dividing tasks.
+- Build the most important features and from there moved forward feature by feature due to lack of time.
+- Task managed and created in trello.
+- Design made in Figma.
+- Documentation written using eraser.
 
 <details>
 <summary>
@@ -27,9 +35,10 @@ This section should not contain anything. Just be sure that meeting notes and re
 
 ---
 
-
 # Exercises
+
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Exercises</strong>
@@ -50,4 +59,3 @@ This section should not contain anything. Just be sure that you have completed t
 </details>
 
 ---
-

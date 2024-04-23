@@ -1,9 +1,9 @@
 # Important information for final deadline
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by final deadline** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by final deadline** _(see course information at [Lovelace](http://lovelace.oulu.fi))_
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
@@ -39,10 +39,21 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 # Analysis and reflection
 
 ## Future Work
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
+
+- Pagination
+- Renting product
+- Messaging owners
+- Improve filtering
+- Chatbot using Open AI
+- Purchasing product using credit card
+- Discounts, deals and offers on products
+- Integrating google maps to show the location of the product
+- Profile page, editing users information or deleting your account
 
 <bloquote>
 Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed
@@ -53,13 +64,12 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-
-
-:pencil2: *Write here your text*
+:pencil2: _Write here your text_
 
 ---
 
 ## Lessons learnt
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -74,13 +84,10 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-:pencil2: *Write here your text*
----
-
-
+## :pencil2: _Write here your text_
 
 ## Comments about the project
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -95,11 +102,12 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: _Write here your text_
 
 ---
 
 ## Comments about the course
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -107,22 +115,29 @@ Comment where you encountered the main difficulties while doing your project wor
 
 <bloquote>
 Make sincere comments about the course. How this course could be improved? What should be changed? What should not be changed?
-
-
 </bloquote>
 
 </details>
 
+## :pencil2: _Write here your text_
+
 ---
 
-:pencil2: *Write here your text*
+<h6>Kurosh Husseini</h6>
+<p>I found the course to be very comprehensive and useful. It provided me with the opportunity to work with various technologies and expand my knowledge of backend development while also enabling me to build a full-stack application. The resources provided were extensive and served as a valuable guide while working on the project, despite a few issues that arose during the course exercises.
+
+While I appreciated the exercises, I feel that the responses or test cases could be improved. Many times, they were ambiguous and lacked sufficient information. Additionally, the workload for the course and the number of credits awarded seemed disproportionate to the amount of work required. In my opinion, this course should be worth 15 credits, considering the numerous backend projects we had to build and the amount of theory we had to cover. Furthermore, the workload did not take into account other courses that students may be taking, which can limit their ability to fully grasp the concepts of this course and hinder their learning experience.
+
+I hope this transparent feedback helps you improve this course for upcoming students. </p>
+
 ---
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+
+|                      **Task**                      |   **Student**   | **Estimated time** |
+| :------------------------------------------------: | :-------------: | :----------------: |
+| Analysis and reflection, Comments about the course | Kurosh Husseini |       20min        |
+|                                                    |                 |                    |
+|                                                    |                 |                    |
+|                                                    |                 |                    |
+|                                                    |                 |                    |

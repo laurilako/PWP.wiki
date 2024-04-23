@@ -262,7 +262,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 |      **Task**       |   **Student**   | **Estimated time** |
 | :-----------------: | :-------------: | :----------------: |
-| Building the Client | Kurosh Husseini |        75h         |
+| Building the Client | Kurosh Husseini |        65h         |
 |                     |                 |                    |
 |                     |                 |                    |
 |                     |                 |                    |
