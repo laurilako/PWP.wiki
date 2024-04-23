@@ -45,16 +45,6 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
 
-- Pagination
-- Renting product
-- Messaging owners
-- Improve filtering
-- Chatbot using Open AI
-- Purchasing product using credit card
-- Discounts, deals and offers on products
-- Integrating google maps to show the location of the product
-- Profile page, editing users information or deleting your account
-
 <bloquote>
 Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed
 
@@ -67,6 +57,16 @@ Explain how you would improve your RESTful API and your client application. Try 
 :pencil2: _Write here your text_
 
 ---
+
+- Pagination
+- Renting product
+- Messaging owners
+- Improve filtering
+- Chatbot using Open AI
+- Purchasing product using credit card
+- Discounts, deals and offers on products
+- Integrating google maps to show the location of the product
+- Profile page, editing users information or deleting your account
 
 ## Lessons learnt
 
