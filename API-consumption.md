@@ -139,8 +139,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 </details>
 
 ---
-
-:pencil2: _Add your diagrams here_
+![kuva](https://github.com/laurilako/PWP/assets/44393608/0487387d-de96-42c1-a931-1e2d4da9fbd2)
 
 ## Client implementation
 
