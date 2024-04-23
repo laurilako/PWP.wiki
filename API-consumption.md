@@ -121,9 +121,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </details>
 
 ---
-
-:pencil2: _Add your diagrams here_
-
+![wireframe](https://github.com/laurilako/PWP/assets/44393608/deb19d30-718f-4709-8736-c3c9ebe64586)
 ---
 
 ### Screen workflow
