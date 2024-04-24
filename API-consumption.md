@@ -121,7 +121,10 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </details>
 
 ---
-![wireframe](https://github.com/laurilako/PWP/assets/44393608/deb19d30-718f-4709-8736-c3c9ebe64586)
+![products_wireframe](https://github.com/laurilako/PWP/assets/44393608/bcdad091-11d0-4f8b-ae9d-a054a17a5678)
+![product_wireframe](https://github.com/laurilako/PWP/assets/44393608/6a8cf91f-d31f-4bdb-9f45-5d126a00610f)
+![create_product_wireframe](https://github.com/laurilako/PWP/assets/44393608/566e2e5e-483b-49ea-8d3e-70c6830fc78c)
+
 ---
 
 ### Screen workflow
