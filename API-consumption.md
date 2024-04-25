@@ -219,7 +219,9 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil2: _Put your diagram here_
+Auxiliary service is not necessary part of ecosystem, but it can provide information for client if client needs it.
+
+![image](https://github.com/laurilako/PWP/assets/71126961/a4bae037-885d-40d2-a9e2-3f80b5f5e17b)
 
 ---
 
