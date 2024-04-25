@@ -86,6 +86,8 @@ Discuss in this section the things that you would have done differently if you s
 
 ## :pencil2: _Write here your text_
 
+Perhaps the biggest thing would be to approach the course differently. The course focused on API and backend development, so maybe we wouldn't take such a big role in client development. Also, we would do the course in a more planned way and the project would perhaps progress more within the framework of the exercises and not then need to be tweaked afterwards to fit the way the course exercises presented.
+
 ## Comments about the project
 
 <details>
