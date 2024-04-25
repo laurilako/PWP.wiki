@@ -199,7 +199,7 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: _Write your description here_
+For auxiliary service, we implemented another API that processes data analysis and provides data endpoints for our client. It processes for example, how many products have been listed in last 24 hours. It is standalone service that does not effect on client or main API usage.
 
 ---
 
