@@ -130,6 +130,12 @@ While I appreciated the exercises, I feel that the responses or test cases could
 
 I hope this transparent feedback helps you improve this course for upcoming students. </p>
 
+<h6>Konsta Laurila</h6>
+
+I agree with Kurosh's points. Course provides very large amount of information and content to learn. The name of the course sounded like it was going to be full-stack focused but it turned out to be more back-end focused and I probably went into the course with the wrong mindset which affected the project we chose and the workload surprised me in the end. Of course, the fact that I got a job in the middle of the course and had much less time than I had originally planned is probably the reason why workload was exhausting.
+
+
+
 ---
 
 ## Resources allocation
@@ -137,7 +143,7 @@ I hope this transparent feedback helps you improve this course for upcoming stud
 |                      **Task**                      |   **Student**   | **Estimated time** |
 | :------------------------------------------------: | :-------------: | :----------------: |
 | Analysis and reflection, Comments about the course | Kurosh Husseini |       20min        |
-|                                                    |                 |                    |
+| Lesson learnt, comments about course |Konsta Laurila| 20min|
 |                                                    |                 |                    |
 |                                                    |                 |                    |
 |                                                    |                 |                    |
