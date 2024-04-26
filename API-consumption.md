@@ -267,5 +267,5 @@ Auxiliary service is not necessary part of ecosystem, but it can provide informa
 | Building the Client | Kurosh Husseini |        65h         |
 | Client, API, Auxiliary                    | Konsta Laurila                 | 20h                   |
 | Client, API, Tests                    |  Bishwas Wagle               |   20h                 |
-|                     |                 |                    |
+| Client, API         |Aleksi Illikainen| 35h |
 |                     |                 |                    |
