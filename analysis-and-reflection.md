@@ -101,17 +101,17 @@ Comment where you encountered the main difficulties while doing your project wor
 </bloquote>
 
 </details>
-<h6>Bishwas Wagle</h6>
-<p>The main challenges that we faced was integrating hypermedia functionality into Sellix's existing architecture. This involved modifying existing APIs, data models, and business logic to support hypermedia representations while maintaining backward compatibility. Ensuring consistency in hypermedia representations across different API endpoints required a lot of work. Different endpoints had different data structures and behaviors, this required careful design to provide consistent hypermedia controls and links. Also validating hypermedia representations and ensuring correct behavior across different scenarios was also difficult. This was mostly because we had zero past experiences working with hypermedia  However, with proper unit tests, we were able to carry on with proper development and maintenance, and increase confidence in the correctness and reliability of the API implementation.
-
-The most enjoyable part of our project was the coordination within our team as we worked on creating a platform inspired by a simple sell/buy ecommerce platform. From brainstorming sessions to coding marathons, every step felt like a collective effort towards a shared vision. The process involved conducting regular meetings, extensive discussions, creative problem-solving, and continuous feedback loops of our works. Although implementing hypermedia was particularly challenging, it actually laid the foundation for future scalability and flexibility. It could enable easier evolution of the API over time, as new resources, actions, and relationships can be added without breaking existing client.</p>
-
-
 ---
 
 :pencil2: _Write here your text_
 
 ---
+
+<h6>Bishwas Wagle</h6>
+<p>The main challenges that we faced was integrating hypermedia functionality into Sellix's existing architecture. This involved modifying existing APIs, data models, and business logic to support hypermedia representations while maintaining backward compatibility. Ensuring consistency in hypermedia representations across different API endpoints required a lot of work. Different endpoints had different data structures and behaviors, this required careful design to provide consistent hypermedia controls and links. Also validating hypermedia representations and ensuring correct behavior across different scenarios was also difficult. This was mostly because we had zero past experiences working with hypermedia  However, with proper unit tests, we were able to carry on with proper development and maintenance, and increase confidence in the correctness and reliability of the API implementation.
+
+The most enjoyable part of our project was the coordination within our team as we worked on creating a platform inspired by a simple sell/buy ecommerce platform. From brainstorming sessions to coding marathons, every step felt like a collective effort towards a shared vision. The process involved conducting regular meetings, extensive discussions, creative problem-solving, and continuous feedback loops of our works. Although implementing hypermedia was particularly challenging, it actually laid the foundation for future scalability and flexibility. It could enable easier evolution of the API over time, as new resources, actions, and relationships can be added without breaking existing client.</p>
+
 
 ## Comments about the course
 
