@@ -86,7 +86,7 @@ Discuss in this section the things that you would have done differently if you s
 
 ## :pencil2: _Write here your text_
 
-Perhaps the biggest thing would be to approach the course differently. The course focused on API and backend development, so maybe we wouldn't take such a big role in client development. Also, we would do the course in a more planned way and the project would perhaps progress more within the framework of the exercises and not then need to be tweaked afterwards to fit the way the course exercises presented.
+Perhaps the biggest thing would be to approach the course differently. The course focused on API and backend development, so maybe we wouldn't take such a big role in client development. Also, we would do the course in a more planned way and the project would perhaps progress more within the framework of the exercises and not then need to be tweaked afterwards to fit the way the course exercises presented. Additionally, some parts of the project should be thought again, as they lean more towards web application.
 
 ## Comments about the project
 
@@ -141,6 +141,9 @@ I hope this transparent feedback helps you improve this course for upcoming stud
 
 I agree with Kurosh's points. Course provides very large amount of information and content to learn. The name of the course sounded like it was going to be full-stack focused but it turned out to be more back-end focused and I probably went into the course with the wrong mindset which affected the project we chose and the workload surprised me in the end. Of course, the fact that I got a job in the middle of the course and had much less time than I had originally planned is probably the reason why workload was exhausting.
 
+<h6>Aleksi Illikainen</h6>
+Overall very interesting and useful course. I personally found the exercises to be helpful and engaging, but I do agree with Kurosh that sometimes the test output was confusing or lacking. I think that most of the evaluation criteria in project deadlines were fine, but I personaly found some of them to be too strict. For example, I fell like the unit test coverage requirement for full points is too strict, as it can lead to making otherwise pointless unit tests for increased test coverage. 
+
 
 
 ---
@@ -152,5 +155,5 @@ I agree with Kurosh's points. Course provides very large amount of information a
 | Analysis and reflection, Comments about the course | Kurosh Husseini |       20min        |
 | Lesson learnt, comments about course |Konsta Laurila| 20min|
 | Lesson Learnt, comments about the project          | Bishwas Wagle   |      20min         |
-|                                                    |                 |                    |
+| Lesson learnt, comments about the course           | Aleksi Illikainen|     20min         |
 |                                                    |                 |                    |
