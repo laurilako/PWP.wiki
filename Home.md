@@ -101,9 +101,9 @@ Finnish online marketplaces are mainly for a Finnish audience and are likely to 
 ### Postman
 - API testing and collection too
 # Links
-[﻿Front-end documentation](./client/README.md) 
+[﻿Front-end documentation](https://github.com/KuroshHusseini/SelliX/tree/main/client) 
 
-[﻿Back-end documentation](./server/README.md) 
+[﻿Back-end documentation](https://github.com/KuroshHusseini/SelliX/tree/main/server) 
 
 [﻿Link to Trello](https://trello.com/invite/b/4pDjHWP6/ATTId23b4b3b0bfef30201fa42abf34c0623CA124F68/programmable-web) 
 
