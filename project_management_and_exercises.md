@@ -25,6 +25,7 @@ This section should not contain anything. Just be sure that meeting notes and re
 - [Task managed and created in Trello.](https://trello.com/invite/b/4pDjHWP6/ATTId23b4b3b0bfef30201fa42abf34c0623CA124F68/programmable-web) 
 - [﻿Design made in Figma.](https://www.figma.com/file/4tgWkKlOcQHjerhmRKXi3x/PROGRAMMABLE-WEB?type=design&node-id=0%3A1&mode=design&t=RFX0r2noUeVfRzzb-1)﻿
 - Documentation, sketching and wireframing using eraser.
+- [Meeting notes](https://github.com/KuroshHusseini/SelliX/blob/main/docs/MEETINGS.md) 
 
 <details>
 <summary>
