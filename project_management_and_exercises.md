@@ -21,10 +21,10 @@ This section should not contain anything. Just be sure that meeting notes and re
 
 - Used agile methodologies to build the application.
 - Weekly meetings for planning and dividing tasks.
-- Build the most important features and from there moved forward feature by feature due to lack of time.
-- Task managed and created in trello.
-- Design made in Figma.
-- Documentation written using eraser.
+- Build the most important features and move forward feature by feature.
+- [Task managed and created in Trello.](https://trello.com/invite/b/4pDjHWP6/ATTId23b4b3b0bfef30201fa42abf34c0623CA124F68/programmable-web) 
+- [﻿Design made in Figma.](https://www.figma.com/file/4tgWkKlOcQHjerhmRKXi3x/PROGRAMMABLE-WEB?type=design&node-id=0%3A1&mode=design&t=RFX0r2noUeVfRzzb-1)﻿
+- Documentation is written using the eraser.
 
 <details>
 <summary>
